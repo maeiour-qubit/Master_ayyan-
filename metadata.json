@@ -1,0 +1,6 @@
+{
+  "name": "MAEIOUR",
+  "description": "The unadulterated silent OS and mechanics dashboard designed for secure planetary engineering, structural mappings, and infinite taxonomies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
